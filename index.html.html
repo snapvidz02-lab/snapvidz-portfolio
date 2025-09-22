@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sumit Kumar — Snapvidz | Portfolio</title>
+  <meta name="description" content="Sumit Kumar (Snapvidz) — Cinematic video editor, photographer & trainer. Portfolio & contact." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#ff7a59;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071026 0%, #071827 60%);}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#ffb199);display:flex;align-items:center;justify-content:center;color:#081424;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .hero h1{font-size:36px;margin:0 0 10px}
+    .hero p{color:var(--muted);line-height:1.6}
+    .cta{margin-top:18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#081424;font-weight:700}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .profile-pic{width:100%;height:100%;border-radius:8px;object-fit:cover}
+    section{margin-top:36px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+    .work{position:relative;overflow:hidden;border-radius:10px;cursor:pointer}
+    .work img{width:100%;height:200px;object-fit:cover;display:block;transition:transform .35s}
+    .work:hover img{transform:scale(1.06)}
+    .work .meta{position:absolute;left:12px;bottom:12px;background:var(--glass);backdrop-filter:blur(6px);padding:8px 10px;border-radius:8px;color:#e6eef8;font-weight:600}
+    footer{padding:28px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    /* modal/lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(2,6,23,0.75);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .2s}
+    .lightbox.open{opacity:1;pointer-events:auto}
+    .lightbox .inner{max-width:1000px;width:100%;background:#071229;padding:18px;border-radius:12px}
+    .lightbox img{width:100%;height:auto;border-radius:8px}
+    .close{margin-top:10px;display:inline-block;padding:8px 12px;background:rgba(255,255,255,0.06);border-radius:8px}
+    /* responsive */
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.brand nav{display:none}.logo{width:48px;height:48px}.hero h1{font-size:28px}.hero p{font-size:15px}.lightbox .inner{padding:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <div style="font-weight:700">Sumit Kumar</div>
+          <div style="font-size:13px;color:var(--muted)">Snapvidz — Editor · Photographer · Trainer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Hi — Main Sumit (Snapvidz). Main cinematic editing, wedding films aur photography karta hoon.</h1>
+        <p>3+ saal ka anubhav (edit mentoring, client films, workshops). Yahan aap mera kaam dekh sakte hain, sample reels play kar sakte hain aur seedha contact kar sakte hain.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Hire / Contact</a>
+          <a style="margin-left:10px;color:var(--muted);font-weight:600" href="#portfolio">View Work</a>
+        </div>
+
+        <div style="margin-top:22px;display:flex;gap:12px">
+          <div class="card" style="padding:12px">
+            <strong>Services</strong>
+            <div style="color:var(--muted);margin-top:6px;font-size:14px">Video Editing · Cinematic Grading · Wedding Films · Photo Retouch · Training Workshops</div>
+          </div>
+          <div class="card" style="padding:12px">
+            <strong>Location</strong>
+            <div style="color:var(--muted);margin-top:6px;font-size:14px">Patna, Bihar</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <!-- Replace this with your actual portrait. Filename: profile.jpg -->
+        <img src="profile.jpg" alt="Sumit Kumar - Snapvidz" class="profile-pic">
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="card">
+        <h3>About</h3>
+        <p style="color:var(--muted);line-height:1.6">Main Sumit Kumar — editor mentor & office controller at PiWF Institute. Main cinematic editing, album design aur wedding filmmaking par classes bhi leta hoon. Mera goal: local talent ko professional level ka editing sikhaana.</p>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h3 style="margin-top:18px">Portfolio</h3>
+      <div class="grid" id="works">
+        <!-- Replace thumbnails with your images or video poster images. Each item has data-full attribute for lightbox -->
+        <div class="work" data-full="work1-large.jpg" onclick="openLightbox(this)">
+          <img src="work1-thumb.jpg" alt="Work 1">
+          <div class="meta">Wedding Highlights</div>
+        </div>
+        <div class="work" data-full="work2-large.jpg" onclick="openLightbox(this)">
+          <img src="work2-thumb.jpg" alt="Work 2">
+          <div class="meta">Cinematic Short</div>
+        </div>
+        <div class="work" data-full="work3-large.jpg" onclick="openLightbox(this)">
+          <img src="work3-thumb.jpg" alt="Work 3">
+          <div class="meta">Album Design</div>
+        </div>
+        <div class="work" data-full="work4-large.jpg" onclick="openLightbox(this)">
+          <img src="work4-thumb.jpg" alt="Work 4">
+          <div class="meta">Drone Reel</div>
+        </div>
+      </div>
+      <p style="color:var(--muted);margin-top:10px">Tip: replace the thumbnail files (work*-thumb.jpg) and large files (work*-large.jpg) with your own images. For videos, use poster thumbnails and link to YouTube/Vimeo from the meta or lightbox.</p>
+    </section>
+
+    <section id="services">
+      <h3 style="margin-top:18px">Courses & Services</h3>
+      <div class="grid">
+        <div class="card">
+          <strong>1-on-1 Editing Mentorship</strong>
+          <div style="color:var(--muted);margin-top:8px">Customized sessions on Premiere Pro, grading, transitions & finale project feedback.</div>
+        </div>
+        <div class="card">
+          <strong>Workshop</strong>
+          <div style="color:var(--muted);margin-top:8px">Group workshop on wedding filmmaking and album design.</div>
+        </div>
+        <div class="card">
+          <strong>Freelance Projects</strong>
+          <div style="color:var(--muted);margin-top:8px">Client wedding films, promotional reels, social content edits.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 style="margin-top:18px">Contact</h3>
+      <div class="card" style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">
+        <div style="flex:1;min-width:260px">
+          <p style="color:var(--muted)">Email: <a href="mailto:sumit@example.com">sumit@example.com</a></p>
+          <p style="color:var(--muted)">Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+          <p style="color:var(--muted)">Instagram: <a href="https://instagram.com/yourhandle" target="_blank">@yourhandle</a></p>
+          <p style="color:var(--muted)"><a href="#" download="Sumit-Kumar-CV.pdf">Download CV</a></p>
+        </div>
+        <div style="min-width:260px">
+          <!-- Simple contact form that opens mail client -->
+          <form onsubmit="event.preventDefault();window.location.href='mailto:sumit@example.com?subject='+encodeURIComponent(document.getElementById('sub').value)+'&body='+encodeURIComponent(document.getElementById('msg').value);">
+            <input id="sub" placeholder="Subject" style="width:100%;padding:10px;border-radius:8px;border:0;margin-bottom:8px;background:#071629;color:#e6eef8">
+            <textarea id="msg" placeholder="Message" style="width:100%;padding:10px;border-radius:8px;border:0;height:96px;background:#071629;color:#e6eef8"></textarea>
+            <button class="btn" style="margin-top:8px">Send Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <strong>Snapvidz</strong> — Sumit Kumar</div>
+      <div style="color:var(--muted)">Built with ❤️ — Single file HTML • Replace images & text to customize</div>
+    </footer>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <div class="inner card" onclick="event.stopPropagation()">
+      <img id="lb-img" src="" alt="">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div style="color:var(--muted);font-size:13px;margin-top:8px" id="lb-caption"></div>
+        <button class="close" onclick="document.getElementById('lightbox').classList.remove('open')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openLightbox(el){
+      var full = el.getAttribute('data-full');
+      var caption = el.querySelector('.meta').innerText;
+      document.getElementById('lb-img').src = full;
+      document.getElementById('lb-caption').innerText = caption;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox(e){
+      if(e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('open');
+    }
+  </script>
+</body>
+</html>
